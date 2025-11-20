@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice Management Dashboard</title>
+    <link rel="stylesheet" href="./management.css" />
+  </head>
+  <body>
+    <!-- SIDEBAR FILTERS -->
+    <aside class="sidebar">
+      <div>
+        <h2>Search & Filter</h2>
+        <div class="filter-group">
+          <label for="search">Search Invoice</label>
+          <input type="text" id="search" placeholder="Enter client or ID..." />
+        </div>
+
+        <div class="filter-group">
+          <label for="dateRange">Date Range</label>
+          <select id="dateRange">
+            <option>This Month</option>
+            <option>Last Month</option>
+            <option>Last 3 Months</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="status-filters-section">
+        <h2>Status</h2>
+        <div class="status-filters">
+          <button class="active">All</button>
+          <button>Paid</button>
+          <button>Pending</button>
+          <button>Overdue</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+      <!-- INVOICE LIST -->
+      <section class="invoice-list">
+        <div class="invoice-card">
+          <div class="invoice-info">
+            <div class="invoice-id">INV-1023</div>
+            <div class="client-name">StaxxHub Limited</div>
+            <span class="status paid">Paid</span>
+          </div>
+          <div class="invoice-meta">
+            <div class="invoice-amount">$1,200.00</div>
+            <div class="invoice-date">Due: Oct 10, 2025</div>
+          </div>
+        </div>
+
+        <div class="invoice-card">
+          <div class="invoice-info">
+            <div class="invoice-id">INV-1024</div>
+            <div class="client-name">Nova Designs Ltd.</div>
+            <span class="status pending">Pending</span>
+          </div>
+          <div class="invoice-meta">
+            <div class="invoice-amount">$890.00</div>
+            <div class="invoice-date">Due: Oct 18, 2025</div>
+          </div>
+        </div>
+
+        <div class="invoice-card">
+          <div class="invoice-info">
+            <div class="invoice-id">INV-1025</div>
+            <div class="client-name">Orion Tech</div>
+            <span class="status overdue">Overdue</span>
+          </div>
+          <div class="invoice-meta">
+            <div class="invoice-amount">$1,540.00</div>
+            <div class="invoice-date">Due: Sep 25, 2025</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INVOICE PREVIEW -->
+      <aside class="invoice-preview">
+        <div class="preview-header">
+          <h3>Invoice #INV-1023</h3>
+          <span>Issued to StaxxHub Limited</span>
+        </div>
+
+        <div class="preview-body">
+          <p>
+            <strong>Details:</strong><br />
+            Web design and development services for Q3 marketing campaign.<br /><br />
+            <strong>Amount:</strong> $1,200.00<br />
+            <strong>Status:</strong> Paid<br />
+            <strong>Due Date:</strong> Oct 10, 2025
+          </p>
+        </div>
+
+        <div class="preview-footer">
+          <span>Last Updated: Oct 12, 2025</span>
+          <button class="download-btn">Download PDF</button>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>

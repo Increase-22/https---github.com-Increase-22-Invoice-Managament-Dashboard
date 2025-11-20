@@ -1,0 +1,301 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  display: flex;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------- SIDEBAR FILTERS ---------- */
+.sidebar {
+  width: 270px;
+  background: #ffffff;
+  border-right: 1px solid #e5e9f0;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  transition: all 0.3s ease;
+}
+
+.sidebar h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #1e293b;
+  font-weight: 650;
+  margin-left: 0.25rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filter-group label {
+  font-size: 1rem;
+  color: #475569;
+  font-weight: 500;
+  color: #475569;
+  padding-left: 0.25rem;
+}
+
+.filter-group input,
+.filter-group select {
+  padding: 0.6rem 0.75rem;
+  border: 1.5px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+.status-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.status-filters button {
+  background: #f1f5f9;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.status-filters-section h2 {
+  margin-bottom: 1rem;
+  color: #1e293b;
+  font-weight: 650;
+  font-size: 1.2rem;
+  margin-left: 0.25rem;
+}
+
+.status-filters button.active,
+.status-filters button:hover {
+  background: #3b82f6;
+  color: #fff;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+/* ---------- INVOICE LIST ---------- */
+.invoice-list {
+  flex: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.invoice-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.invoice-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.invoice-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.invoice-id {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.client-name {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.invoice-meta {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: flex-end;
+}
+
+.invoice-amount {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.invoice-date {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* ---------- STATUS TAGS ---------- */
+.status {
+  padding: 0.3rem 0.75rem;
+  border-radius: 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-top: 0.3rem;
+}
+
+.status.paid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.pending {
+  background: #fff7d6;
+  color: #92400e;
+}
+
+.status.overdue {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ---------- INVOICE DETAIL PREVIEW ---------- */
+.invoice-preview {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.preview-header {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.preview-header h3 {
+  color: #1e293b;
+  margin-bottom: 0.3rem;
+}
+
+.preview-header span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.preview-body {
+  flex: 1;
+}
+
+.preview-body p {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.preview-footer {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.download-btn {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 1024px) {
+  .invoice-preview {
+    order: -1;
+  }
+
+  .main {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e5e9f0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .filter-group input,
+  .filter-group select {
+    width: 100%;
+  }
+
+  .main {
+    padding: 1rem;
+  }
+
+  .invoice-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .invoice-meta {
+    align-items: flex-start;
+    margin-top: 0.5rem;
+  }
+
+  .invoice-preview {
+    padding: 1rem;
+  }
+}
